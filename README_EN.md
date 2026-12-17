@@ -6,20 +6,13 @@
 
 ## 📢 Paper Status
 
-> **This paper is currently under review.**
->
-> This work received the guidance of **Dr. Ricardo Emanuel Vaz Vargas** from **Petrobras (Petróleo Brasileiro S.A.)**, Brazil, who is also a co-author of this paper.
+The paper is available online in [*Measurement* 293 (2027), 123726](https://doi.org/10.1016/j.measurement.2026.123726) and is assigned to the **1 January 2027** issue.
 
->
-> Once accepted, the full citation (BibTeX), journal / conference name, DOI, and link to the paper will be updated here. Stay tuned.
+**Dynamic spatio-temporal reasoning and confidence-driven gating model for oil well fault detection**
 
-```
-Title : Dynamic Spatio-Temporal Reasoning and Confidence-Driven Gating
-        Model for Multi-Sensor Fault Detection in Oil Wells
-Status: Under Review (to be updated)
-Cite  : (to be updated upon acceptance)
-Link  : (to be updated upon acceptance)
-```
+Fei Cao, Ricardo Emanuel Vaz Vargas, Guoyong Zhen, Yuchao Wang, Hao Yang, Yunfen Qiao, Yanjun Zhang
+
+DOI: [`10.1016/j.measurement.2026.123726`](https://doi.org/10.1016/j.measurement.2026.123726)
 
 ---
 
@@ -40,11 +33,13 @@ Using the **3W dataset**, a real multi-sensor production dataset from offshore o
 
 ### 🏆 Key Results
 
-| Metric | Fast Abrupt Fault | Long-term Slow Fault |
-|--------|:---:|:---:|
-| F1-Score | Superior | **0.97** |
-| False Negative Rate (FNR) | Superior | **0.02** |
-| Inference FLOPs Reduction | 20%-25% | 20%-25% |
+The paper evaluates two faults on the 3W dataset: spurious closure of the downhole safety valve (Class 2, abrupt) and hydrate formation in the production line (Class 8, slow-progressive).
+
+| Fault | F1 score | False negative rate (FNR) |
+|---|---:|---:|
+| Hydrate formation in the production line (Class 8) | **0.96** | **0.02** |
+
+These figures are from the [published abstract](https://www.sciencedirect.com/science/article/pii/S0263224126034366) and apply to Class 8 only. The abstract also reports that confidence-driven early exit improved inference efficiency, without specifying a percentage.
 
 ---
 
@@ -216,14 +211,18 @@ itr_module:
 
 ## 📄 Citation
 
-The following placeholder will be updated once the paper is accepted:
+If you use this project in your research, please cite the published paper:
 
 ```bibtex
-@unpublished{DSR-CDGNet2026,
-  title   = {Dynamic Spatio-Temporal Reasoning and Confidence-Driven Gating Model for Multi-Sensor Fault Detection in Oil Wells},
-  author  = {Fei Cao and Ricardo Emanuel Vaz Vargas},
-  note    = {Manuscript under review},
-  year    = {2026}
+@article{Cao2027DSRCDGNet,
+  title   = {Dynamic spatio-temporal reasoning and confidence-driven gating model for oil well fault detection},
+  author  = {Fei Cao and {Vaz Vargas}, Ricardo Emanuel and Guoyong Zhen and Yuchao Wang and Hao Yang and Yunfen Qiao and Yanjun Zhang},
+  journal = {Measurement},
+  year    = {2027},
+  volume  = {293},
+  pages   = {123726},
+  doi     = {10.1016/j.measurement.2026.123726},
+  url     = {https://doi.org/10.1016/j.measurement.2026.123726}
 }
 ```
 

@@ -6,19 +6,13 @@
 
 ## 📢 论文状态
 
-> **本论文当前正在投稿中（Under Review）。**
->
-> 本工作得到了**巴西国家石油公司（Petrobras）** 的 **Ricardo Emanuel Vaz Vargas** 博士的指导，他同时也是本文的合著者。
->
-> 论文一经接收，本仓库将立即补充完整的引用信息（BibTeX）、期刊/会议名称、DOI 以及原文链接。敬请关注更新。
+论文已在 [*Measurement* 293 (2027), 123726](https://doi.org/10.1016/j.measurement.2026.123726) 在线发表，编入期刊日期为 **2027 年 1 月 1 日**的第 293 卷。
 
-```
-Title : Dynamic Spatio-Temporal Reasoning and Confidence-Driven Gating
-        Model for Multi-Sensor Fault Detection in Oil Wells
-Status: Under Review (待补充)
-Cite  : 待补充
-Link  : 待补充
-```
+**Dynamic spatio-temporal reasoning and confidence-driven gating model for oil well fault detection**
+
+Fei Cao, Ricardo Emanuel Vaz Vargas, Guoyong Zhen, Yuchao Wang, Hao Yang, Yunfen Qiao, Yanjun Zhang
+
+DOI: [`10.1016/j.measurement.2026.123726`](https://doi.org/10.1016/j.measurement.2026.123726)
 
 ---
 
@@ -39,11 +33,13 @@ Link  : 待补充
 
 ### 🏆 核心结果
 
-| 指标 | 快速突变型故障 | 长时缓变型故障 |
-|------|:---:|:---:|
-| F1-Score | 优越 | **0.97** |
-| 漏报率 (FNR) | 优越 | **0.02** |
-| 推理计算量减少 | 20%-25% | 20%-25% |
+论文在 3W 数据集上评估了两类故障：井下安全阀误关（Class 2，快速突变）和生产管线水合物形成（Class 8，长时缓变）。
+
+| 故障 | F1 分数 | 漏报率（FNR） |
+|---|---:|---:|
+| 生产管线水合物形成（Class 8） | **0.96** | **0.02** |
+
+以上数值来自[期刊正式摘要](https://www.sciencedirect.com/science/article/pii/S0263224126034366)，仅适用于 Class 8。摘要还报告，置信度驱动的提前退出机制提高了推理效率，但未给出具体提升比例。
 
 ---
 
@@ -215,14 +211,18 @@ itr_module:
 
 ## 📄 引用
 
-论文接收后将更新本节，暂时可引用为：
+若在研究中使用本项目，请引用正式发表的论文：
 
 ```bibtex
-@unpublished{DSR-CDGNet2026,
-  title   = {Dynamic Spatio-Temporal Reasoning and Confidence-Driven Gating Model for Multi-Sensor Fault Detection in Oil Wells},
-  author  = {Fei Cao and Ricardo Emanuel Vaz Vargas},
-  note    = {Manuscript under review},
-  year    = {2026}
+@article{Cao2027DSRCDGNet,
+  title   = {Dynamic spatio-temporal reasoning and confidence-driven gating model for oil well fault detection},
+  author  = {Fei Cao and {Vaz Vargas}, Ricardo Emanuel and Guoyong Zhen and Yuchao Wang and Hao Yang and Yunfen Qiao and Yanjun Zhang},
+  journal = {Measurement},
+  year    = {2027},
+  volume  = {293},
+  pages   = {123726},
+  doi     = {10.1016/j.measurement.2026.123726},
+  url     = {https://doi.org/10.1016/j.measurement.2026.123726}
 }
 ```
 
